@@ -12,16 +12,13 @@ class StatsScreen extends StatelessWidget {
         title: const Text('Statistiques'),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
         actions: [
-          Center(
-            child: IconButton(
+          IconButton(
               icon: const Icon(Icons.bar_chart),
               onPressed: () {
                 Navigator.pop(context);
               },
             ),
-          ),
-          ListBody(children: [const Text('Sur tant de tâches il y a tant de tâches accomplies.')],)
-        ],
+          ],
       ),
     );
   }

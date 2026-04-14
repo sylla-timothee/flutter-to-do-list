@@ -67,7 +67,7 @@ class _TodoListScreenState extends State<TodoListScreen> {
             },
           ),
         ],
-              // F5 — Navigation vers l'écran Statistiques
+// F5 — Navigation vers l'écran Statistiques
       ),
 // Liste des taches et celle créer sont ajouter a la liste après la création.
       body: ListView.builder(
